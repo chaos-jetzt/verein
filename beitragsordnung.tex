@@ -1,0 +1,119 @@
+\documentclass[
+    a4paper,
+    11pt,
+    parskip=half,
+    DIV=12
+]{scrartcl}
+
+\usepackage{fontspec}
+\usepackage[ngerman]{babel}
+\usepackage[autostyle=true,german=quotes]{csquotes}
+\usepackage{geometry}
+\usepackage{enumitem}
+\usepackage{scrlayer-scrpage}
+\usepackage{xcolor}
+\usepackage{hyperref}
+
+% \geometry{left=2.5cm, right=2.5cm, top=2.5cm, bottom=2.5cm}
+
+\newcommand{\Vereinsname}{chaos.jetzt e.\,V.}
+\newcommand{\VereinsnameZiel}{chaos.jetzt e.\,V.}
+\newcommand{\VereinsnamePDF}{chaos.jetzt e. V.}
+\newcommand{\Vereinssitz}{Ulm}
+\newcommand{\GruendungsDatum}{21.11.2026}
+
+\hypersetup{
+    pdftitle={Beitragsordnung \VereinsnamePDF},
+    pdfauthor={\VereinsnamePDF},
+    colorlinks=true,
+    linkcolor=black,
+    urlcolor=blue
+}
+
+\pagestyle{scrheadings}
+\clearpairofpagestyles
+\ihead{\small \Vereinsname}
+\ohead{\small Beitragsordnung (Fassung vom \GruendungsDatum)}
+\cfoot{\small\thepage}
+\setheadsepline{0.4pt}[]
+
+\makeatletter
+\renewcommand{\thesection}{\S\,\arabic{section}}
+\renewcommand{\sectionformat}{\thesection\quad}
+
+\renewcommand{\thesubsection}{\alph{subsection})}
+\renewcommand{\subsectionformat}{\thesubsection\quad}
+\makeatother
+
+\RedeclareSectionCommand[
+    beforeskip=1.2em,
+    afterskip=0.3em,
+    font=\normalfont\large\bfseries
+]{section}
+
+\RedeclareSectionCommand[
+    beforeskip=0.8em,
+    afterskip=0.25em,
+    font=\normalfont\bfseries
+]{subsection}
+
+\newlist{absaetze}{enumerate}{1}
+\setlist[absaetze]{
+    label=(\arabic*),
+    leftmargin=*,
+    align=left,
+    itemsep=0.4em,
+    topsep=0.2em
+}
+
+\newlist{unterpunkte}{enumerate}{1}
+\setlist[unterpunkte]{
+    label=\arabic*.,
+    leftmargin=1.5em,
+    itemsep=0.2em,
+    topsep=0.2em
+}
+
+\begin{document}
+
+\begin{center}
+    {\Huge\bfseries Beitragsordnung}\\[0.4em]
+    {\LARGE \Vereinsname}\\[0.6em]
+    {\small Beschlossen am \GruendungsDatum}
+\end{center}
+\vspace{1em}
+\hrule
+\vspace{1em}
+
+\section{Höhe des Mitgliedsbeitrags}
+\begin{absaetze}
+    \item Der jährliche Mitgliedsbeitrag beträgt für ordentliche Mitglieder, welche laut Satzung (§\,3\,Abs.\,1) natürliche Personen sind: 12€
+    \item Der Vorstand kann auf Antrag eine Befreiung von der Zahlungspflicht, oder eine Ermäßigung des Beitrages erteilen, ggf. auch rückwirkend. Der Vorstand entscheidet nach billigem Ermessen.
+    \item Der jährliche Mitgliedsbeitrag beträgt für Fördermitglieder, welche natürliche Personen sind mindestens 120€.
+    \item Jedes Mitglied ist jederzeit dazu berechtigt in eigenem Ermessen schriftlich dem Vorstand gegenüber den eigenen Mitgliedsbeitrag auf einen beliebigen Betrag festzulegen, sofern dieser über dem definierten Mindestbetrag liegt und diesen nicht um das fünfzehnfache übersteigt.
+\end{absaetze}
+
+\section{Vereinseintritt}
+\begin{absaetze}
+    \item Bei Vereinseintritt ist ein anteiliger Jahresbeitrags von je einem Zwölftel pro verbleibenden Kalendermonats bis zur nächsten turnusmäßigen Beitragserhebung fällig.
+    \item Die Leistung des Eintrittsbeitrags hat zusammen mit dem Aufnahmeantrag zu erfolgen. Erfolgt die Zahlung nicht, so ist der Aufnahmeantrag, unbeschadet einer bereits erfolgten Annahme, unwirksam.
+\end{absaetze}
+
+\section{Verfahren}
+\begin{absaetze}
+    \item Der Beitrag wird zu Beginn des Geschäftsjahres erhoben. Der erste Jahresbeitrag ist ungeachtet §\,2 in voller Höhe 6 Wochen nach Gründung fällig.
+    \item Die Zahlung kann per Überweisung oder per Barzahlung an ein Mitglied des Vorstandes erfolgen, sofern dieses zustimmt. Der Verein darf das Lastschrifteinzugsverfahren zur Verfügung stellen.
+    \item Zahlungsverzug tritt automatisch vier Wochen nach Zustellung der Zahlungsaufforderung ein.
+\end{absaetze}
+
+\section{Beitragszeitraum}
+\begin{absaetze}
+    \item Das Beitragsjahr ist das Geschäftsjahr.
+\end{absaetze}
+
+\section{Inkrafttreten}
+\begin{absaetze}
+    \item Diese Beitragsordnung tritt mit Gründung des Vereins in Kraft.
+\end{absaetze}
+
+\end{document}
